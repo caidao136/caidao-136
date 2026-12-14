@@ -297,6 +297,10 @@ def check_symbol(sym, state):
         alert_pos = pos
         skip_note = ''
         if camp is None:
+            if not premise_ok(direction):
+                # 先看 1 小时定位置：做多时 1 小时已出绿、做空时已出红，
+                # 这个方向的机会已经没有了，不进场，也不等第二次信号
+                continue
             if kind == 'shun':
                 if fangliang:
                     continue  # 放量金叉/死叉不进场，等下一次温和信号算第 1 次
