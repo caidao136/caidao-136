@@ -7,7 +7,7 @@
 ## 安装
 
 ```bash
-npx skills add lpgeai-ship-it/caidao-136 --skill caidao-136
+npx skills add caidao136/caidao-136 --skill caidao-136
 ```
 
 装好后直接对你的 agent 说：
